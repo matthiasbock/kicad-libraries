@@ -1,0 +1,28 @@
+[submodule "lib/stm32-kicad-lib"]
+	path = lib/stm32-kicad-lib
+	url = https://github.com/esden/stm32-kicad-lib.git
+
+[submodule "projects/encoders-and-buttons-board"]
+	path = projects/encoders-and-buttons-board
+	url = https://github.com/matthiasbock/encoders-and-buttons-board.git
+
+[submodule "projects/oled-control-board"]
+	path = projects/oled-control-board
+	url = https://github.com/matthiasbock/oled-control-board.git
+
+[submodule "lib/kicad-symbols"]
+	path = lib/kicad-symbols
+	url = https://gitlab.com/kicad/libraries/kicad-symbols.git
+
+[submodule "lib/kicad-footprints"]
+	path = lib/kicad-footprints
+	url = https://gitlab.com/kicad/libraries/kicad-footprints.git
+
+[submodule "lib/kicad-packages3d"]
+	path = lib/kicad-packages3d
+	url = https://gitlab.com/kicad/libraries/kicad-packages3d.git
+
+[submodule "lib/kicad-packages3d-source"]
+	path = lib/kicad-packages3d-source
+	url = https://gitlab.com/kicad/libraries/kicad-packages3d-source.git
+
